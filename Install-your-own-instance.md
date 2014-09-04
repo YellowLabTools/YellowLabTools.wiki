@@ -22,7 +22,7 @@ If `npm install` fails, try this command `npm install -g node-gyp` and retry `np
 node server.js
 ```
 
-4) Open you browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`.
+4) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`.
 
 
 ## Method 2: In a virtual machine with Vagrant
