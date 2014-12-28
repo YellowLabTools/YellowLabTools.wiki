@@ -2,7 +2,7 @@ Installing your own version is not difficult. It can be usefull if you work on a
 
 ## Method 1: Manual installation
 
-You need this 3 brothers: [Git](http://git-scm.com/downloads), [NodeJS](http://nodejs.org/download/) and [Bower](http://bower.io/#install-bower). Click on the links to know how to install them.
+You need these 3 tools: [Git](http://git-scm.com/downloads), [NodeJS](http://nodejs.org/download/) and [Bower](http://bower.io/#install-bower). Click on the links to know how to install them.
 
 1) Clone this repository somewhere on your computer:
 ```shell
