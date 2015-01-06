@@ -8,13 +8,19 @@ npm install -g yellowlabtools
 ```
 
 ### Run
-Now you can launch this command from anywhere on your computer:
 
+Now you can launch this command from anywhere on your computer:
 ```shell
 yellowlabtools www.google.fr
 ```
 
+To save the result in a file:
+```shell
+yellowlabtools www.google.fr > resultFile.json
+```
+
 ### Result
+
 The result is printed directly to the stdout, and is JSON. Don't hesitate to ask if you would like another output format.
 
 *Note: The JSON output is very long*
