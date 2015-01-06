@@ -1,4 +1,4 @@
-The core of Yellow Lab Tools can be executed from the command line. It simply analyzes a page and outputs the JSON when the test is complete. (Don't hesitate to ask if you would like another output format.)
+The core of Yellow Lab Tools can be executed from the command line. It simply analyzes a page and outputs the JSON when the test is complete.
 
 ### Install Yellow Lab Tools
 You need to install it globally, so the `yellowlabtools` CLI is automatically added to your PATH.
@@ -13,5 +13,8 @@ Now you can launch this command from anywhere on your computer:
 ```shell
 yellowlabtools www.google.fr
 ```
+
+### Result
+The result is printed directly to the stdout, and is JSON. Don't hesitate to ask if you would like another output format.
 
 *Note: The JSON output is very long*
