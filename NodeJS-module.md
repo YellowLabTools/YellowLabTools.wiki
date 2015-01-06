@@ -9,9 +9,9 @@ Yellow Lab Tools is build around a core, which is a NodeJS module. The server us
 npm install yellowlabtools --save
 ```
 
-### Use the promise
+### Example
 
-The core returns a promise you can use this way:
+The core returns a **promise** you can use this way:
 ```js
 var ylt = require('../lib/index');
 
@@ -32,10 +32,10 @@ ylt(url).
 
 ### Options
 
-no options for the moment
+*no options for the moment*
 
 
 ### Result
 
-The `data` attribute provided in the `.then()` is the entire JSON response. It can be long.
+The `data` attribute provided in the `.then()` is the entire JSON response. It is long.
 
