@@ -2,6 +2,8 @@ Installing your own version is not difficult. It can be usefull if you work on a
 
 ## Method 1: Manual installation
 
+_Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost)._
+
 You need these 3 tools: [Git](http://git-scm.com/downloads), [NodeJS](http://nodejs.org/download/) and [Bower](http://bower.io/#install-bower). Click on the links to know how to install them.
 
 1) Clone this repository somewhere on your computer:
@@ -32,6 +34,8 @@ node server.js
 
 
 ## Method 2: In a virtual machine with Vagrant
+
+_Recommended if you already know Vagrant._
 
 You need VirtualBox & Vagrant.
 
