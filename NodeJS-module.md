@@ -15,7 +15,7 @@ The core returns a **promise** you can use this way:
 ```js
 var ylt = require('../lib/index');
 
-ylt(url).
+ylt(urlToTest).
 
     then(function(data) {
 
