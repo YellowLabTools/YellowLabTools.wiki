@@ -23,16 +23,24 @@ The parameters are sent in the body as JSON. For this, your need to:
 The URL of the page you want to test (mandatory). 
 If no protocol is specified, `http://` will automatically be added.
 
-#### waitForResponse [Boolean]
-This API request can work in two modes. 
-With `waitForResponse` set to true (default), it will wait until the test is finished, then send a 302 redirect to the result route for the run (GET http://yellowlab.tools/results/abc123). You might need to configure your HTTP request manager to follow redirects. 
-With `waitForResponse` set to false, the request will respond instantly with a runId. You will then be able to request the run's status (position in queue). See 
+##### waitForResponse [Boolean]
+This API request can work in two modes.  
+With `waitForResponse` set to `true` (default), it will wait until the test is finished, then send a 302 redirect to the result route for the run. See [Retrieve the result](#retrieve-the-result). You might need to configure your HTTP request manager to follow redirects.  
+With `waitForResponse` set to `false`, the request will respond instantly with a runId. You will then be able to request the run's status (position in queue) and poll it until the run is complete. See [Check the status of a run](#check-the-status-of-a-run).  
+
+##### partialResult [String]
+When `waitForResponse` is `true`, the default behavior is to redirect you to the full result JSON, which is heavy. If you only need a part of it, you can use this option to indicate which part of the response you need.  
+- **generalScores** redirects the query to `/api/results/<runId>/generalScores`
+- **rules** redirects the query to `/api/results/<runId>/rules`
+- **javascriptExecutionTree** redirects the query to `/api/results/<runId>/javascriptExecutionTree`
+- **phantomas** redirects the query to `/api/results/<runId>/toolsResults/phantomas`
+
 
 ## Check the status of a run
 
 
 
-## Retrieve the results of a run
+## Retrieve the result
 
 
 
