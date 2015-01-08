@@ -21,6 +21,6 @@ yellowlabtools www.google.fr > resultFile.json
 
 ### Result
 
-The result is printed directly to the stdout, and is JSON. Don't hesitate to ask if you would like another output format.
+[JSON output format](https://github.com/gmetais/YellowLabTools/wiki/JSON-output-format)
 
-*Note: The JSON output is very long*
+The result is printed directly to the stdout, and is JSON. Don't hesitate to ask if you would like another output format.
