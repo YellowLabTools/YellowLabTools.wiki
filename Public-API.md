@@ -88,7 +88,7 @@ GET http://yellowlab.tools/api/results/<runId>/generalScores
 
 ```
 GET http://yellowlab.tools/api/results/<runId>/rules
-=> Returns the scores for each rule (DOMelementsCount, requests, ...) and their offenders
+=> Returns the scores for each YLT rule and offenders
 ```
 
 ```
