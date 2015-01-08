@@ -50,7 +50,7 @@ Response:
 ```json
 {
   "runId": "abc123",
-  "params": {...},
+  "params": { (run parameters sent to the API) },
   "status": {
     "statusCode": "awaiting",
     "position": 2
