@@ -50,7 +50,7 @@ Response:
 ```json
 {
   "runId": "abc123",
-  "params": { (run parameters sent to the API) },
+  "params": { url: "http://www.google.com" },
   "status": {
     "statusCode": "awaiting",
     "position": 2
