@@ -9,11 +9,11 @@ The parameters are sent in the body as JSON. For this, your need to:
 - add this header `Content-Type: application/json`
 - send the parameters in the body in JSON. Please check you are sending valid JSON, otherwise you will receive a SyntaxError message.
 
-**Body parameters example:**
+**Body parameters in POST request example:**
 ```json
 {
-    "url": "http://www.google.com",
-    "waitForResponse": true
+  "url": "http://www.google.com",
+  "waitForResponse": true
 }
 ```
 
@@ -25,7 +25,7 @@ If no protocol is specified, `http://` will automatically be added.
 
 ##### waitForResponse [Boolean]
 This API request can work in two modes.  
-With `waitForResponse` set to `true` (default), it will wait until the test is finished, then send a 302 redirect to the result route for the run. See [Retrieve the result](#retrieve-the-result). You might need to configure your HTTP request manager to follow redirects.  
+With `waitForResponse` set to `true` (default), it will wait until the run is finished, then send a 302 redirect to the result route for the run. See [Retrieve the result](#retrieve-the-result). You might need to configure your HTTP request manager to follow redirects.  
 With `waitForResponse` set to `false`, the request will respond instantly with a runId. You will then be able to request the run's status (position in queue) and poll it until the run is complete. See [Check the status of a run](#check-the-status-of-a-run).  
 
 ##### partialResult [String]
@@ -38,10 +38,68 @@ When `waitForResponse` is `true`, the default behavior is to redirect you to the
 
 ## Check the status of a run
 
+When launching a run with `waitForResponse` set to false, the API immediatly responds a simple JSON similar to `{"runId": "abc123"}`.  
+The run is pushed in a waiting queue which launches one run at a time.
+
+You can then ask the status of the run with this request:
+```
+GET http://yellowlab.tools/api/runs/<runId>
+```
+
+Response:
+```json
+{
+  "runId": "abc123",
+  "params": {...},
+  "status": {
+    "statusCode": "awaiting",
+    "position": 2
+  }
+}
+```
+
+**statusCode** can have these values:
+- `awaiting`: waiting behind some other runs. The `position` attribute is only available when statusCode is `awaiting`. A position of 2 in this example means you are waiting behind the current run and another one.
+- `running`: processing...
+- `complete`: the run is done, you can now retrieve the results.
+- `failed`: an error occurred. An `error` attribute containing a message is given.
+
 
 
 ## Retrieve the result
 
+One the run is complete, you can get the result with this request:
+```
+GET http://yellowlab.tools/api/results/<runId>
+```
+
+If the run is not yet complete or if the run failed, the API will respond with a 404 Not found error.  
+Otherwise, you receive the full JSON.
+
+
+## Retrieve a part of the result only
+
+If you don't need the entire JSON, you can specify which part of the response you want, by telling which part you need at the end of the url.
+
+```
+GET http://yellowlab.tools/api/results/<runId>/generalScores
+=> Returns the calculated general score and all the category scores
+```
+
+```
+GET http://yellowlab.tools/api/results/<runId>/rules
+=> Returns the scores for each rule (DOMelementsCount, requests, ...) and their offenders
+```
+
+```
+GET http://yellowlab.tools/api/results/<runId>/javascriptExecutionTree
+=> Returns the JavaScript profiling informations
+```
+
+```
+GET http://yellowlab.tools/api/results/<runId>/phantomas
+=> Returns the raw JSON result from Phantomas
+```
 
 
 ## Anti flood
