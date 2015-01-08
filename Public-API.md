@@ -73,8 +73,7 @@ One the run is complete, you can get the result with this request:
 GET http://yellowlab.tools/api/results/<runId>
 ```
 
-If the run is not yet complete or if the run failed, the API will respond with a 404 Not found error.  
-Otherwise, you receive the full JSON.  
+If the run is not yet complete or if the run failed, the API will respond with a 404 Not found error. Otherwise, you receive the full JSON.  
 See the JSON output format [here](https://github.com/gmetais/YellowLabTools/wiki/JSON-output-format).
 
 
