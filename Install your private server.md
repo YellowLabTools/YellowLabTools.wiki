@@ -27,7 +27,7 @@ grunt build
 
 4) Launch the server
 ```shell
-node server.js
+node bin/server.js
 ```
 
 5) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`.
