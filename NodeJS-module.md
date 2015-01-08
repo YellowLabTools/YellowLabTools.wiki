@@ -37,5 +37,6 @@ ylt(urlToTest).
 
 ### Result
 
-The `data` attribute provided in the `.then()` is the entire JSON response. It is long.
+The `data` attribute provided in the `.then()` is the entire JSON response.  
+See the JSON output format [here](https://github.com/gmetais/YellowLabTools/wiki/JSON-output-format).
 
