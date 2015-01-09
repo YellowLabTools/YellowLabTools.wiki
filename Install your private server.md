@@ -26,7 +26,7 @@ node bin/server.js
 
 3bis) If you want to have the webperf optimized front-end (minification, concatenation, ...)
 ```shell
-npm install -g grunt
+npm install -g grunt-cli
 npm install -g phantomjs
 grunt build
 NODE_ENV=production node bin/server.js
