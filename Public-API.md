@@ -25,6 +25,7 @@ If no protocol is specified, `http://` will automatically be added.
 
 ##### screenshot [Boolean]
 If true, takes a screenshot of the loaded webpage. Default is false.  
+The screenshot is a small, low-quality JPG thumbnail as it is optimized for minimal disk space. If you need a high quality screenshot, consider using the command-line or the NodeJS module.  
 The JSON result will contain an additional `screenshotUrl` property. This url can also be guessed from the runId: `http://yellowlab.tools/api/results/<runId>/screenshot.jpg`.
 
 ##### waitForResponse [Boolean]
