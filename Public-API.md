@@ -23,6 +23,10 @@ The parameters are sent in the body as JSON. For this, your need to:
 The URL of the page you want to test (mandatory). 
 If no protocol is specified, `http://` will automatically be added.
 
+##### screenshot [Boolean]
+If true, takes a screenshot of the loaded webpage. Default is false.  
+The JSON result will contain an additional `screenshotUrl` property. This url can also be guessed from the runId: `http://yellowlab.tools/api/results/<runId>/screenshot.jpg`.
+
 ##### waitForResponse [Boolean]
 This API request can work in two modes.  
 With `waitForResponse` set to `true` (default), it will wait until the run is finished, then send a 302 redirect to the result route for the run. See [Retrieve the result](#retrieve-the-result). You might need to configure your HTTP request manager to follow redirects.  
@@ -100,6 +104,14 @@ GET http://yellowlab.tools/api/results/<runId>/javascriptExecutionTree
 GET http://yellowlab.tools/api/results/<runId>/phantomas
 => Returns the raw JSON result from Phantomas
 ```
+
+## Retrieve the screenshot
+
+If the run was launched with the `screenshot` option, the image will be available at this URL:
+```
+GET http://yellowlab.tools/api/results/<runId>/screenshot.jpg
+```
+
 
 
 ## Anti flood
