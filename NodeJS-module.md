@@ -15,14 +15,15 @@ The core returns a **promise** you can use this way:
 ```js
 var ylt = require('../lib/index');
 
-ylt(urlToTest).
+ylt(urlToTest)
 
-    then(function(data) {
+    .then(function(data) {
 
         console.log('Success');
         console.log(JSON.stringify(data, null, 2));
 
-    }).fail(function(err) {
+    })
+    .fail(function(err) {
         
         console.log('Test failed for url: ' + url);
         console.error(err);
@@ -32,8 +33,19 @@ ylt(urlToTest).
 
 ### Options
 
-*no options for the moment*
+You can launch the test with options:
+```js
+var yltOptions = {
+    screenshot: '/my/path/screenshot.png'
+};
 
+ylt(urlToTest, options)
+    .then(function(data) { });
+```
+
+##### screenshot [String or false]
+The path where you want the screenshot to be saved (or false if you don't want a screenshot).  
+The file will be a large PNG file (unlike the public API option that only stores a small JPG thumbnail).
 
 ### Result
 
