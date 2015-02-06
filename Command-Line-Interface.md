@@ -24,3 +24,14 @@ yellowlabtools www.google.fr > resultFile.json
 See the JSON output format [here](https://github.com/gmetais/YellowLabTools/wiki/JSON-output-format).
 
 The result is printed directly to the stdout, and is JSON. Don't hesitate to ask if you would like another output format.
+
+
+### Options
+
+You can launch the test with optional parameters like this:
+```shell
+yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png
+```
+
+##### screenshot
+`--screenshot=` Will take a screenshot and use this value as the output path. It needs to end with ".png".
