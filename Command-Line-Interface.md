@@ -30,8 +30,11 @@ The result is printed directly to the stdout, and is JSON. Don't hesitate to ask
 
 You can launch the test with optional parameters like this:
 ```shell
-yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png
+yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png --js-deep-analysis
 ```
 
 ##### screenshot
 `--screenshot=` Will take a screenshot and use this value as the output path. It needs to end with ".png".
+
+##### JS deep analysis
+`--js-deep-analysis` When activated, the javascriptExecutionTree will contain sub-requests.
