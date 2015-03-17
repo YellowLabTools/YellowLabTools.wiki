@@ -47,6 +47,9 @@ ylt(urlToTest, options)
 The path where you want the screenshot to be saved (or false if you don't want a screenshot).  
 The file will be a large PNG file (unlike the public API option that only stores a small JPG thumbnail).
 
+##### jsDeepAnalysis [Boolean]
+Should the JS profiler analyze and return sub-function calls. It is mainly used to understand what underlying DOM calls are made by jQuery functions. If true, a spied function such as the jQuery `$('#foo')` will have a child function `getElementById('foo')` in the JSON output.
+
 ### Result
 
 The `data` attribute provided in the `.then()` is the entire JSON response.  
