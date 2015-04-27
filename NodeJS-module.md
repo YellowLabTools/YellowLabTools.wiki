@@ -36,12 +36,16 @@ ylt(urlToTest)
 You can launch the test with options:
 ```js
 var yltOptions = {
+    device: 'mobile',
     screenshot: '/my/path/screenshot.png'
 };
 
 ylt(urlToTest, options)
     .then(function(data) { });
 ```
+
+##### device [String]
+Use "phone" or "tablet" to simulate a mobile device (by user-agent and viewport size). Default is "desktop".
 
 ##### screenshot [String or false]
 The path where you want the screenshot to be saved (or false if you don't want a screenshot).  
