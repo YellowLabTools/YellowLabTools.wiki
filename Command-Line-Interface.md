@@ -32,7 +32,8 @@ You can launch the test with optional parameters like this:
 ```shell
 yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png --js-deep-analysis
 ```
-
+##### device
+`--device=` Use "phone" or "tablet" to simulate a mobile device (by user-agent and viewport size). Default is "desktop".
 ##### screenshot
 `--screenshot=` Will take a screenshot and use this value as the output path. It needs to end with ".png".
 
