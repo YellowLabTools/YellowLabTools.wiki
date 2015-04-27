@@ -23,6 +23,9 @@ The parameters are sent in the body as JSON. For this, your need to:
 The URL of the page you want to test (mandatory). 
 If no protocol is specified, `http://` will automatically be added.
 
+##### device [String]
+Use "phone" or "tablet" to simulate a mobile device (by user-agent and viewport size). Default is "desktop".
+
 ##### screenshot [Boolean]
 If true, takes a screenshot of the loaded webpage. Default is false.  
 The screenshot is a small, low-quality JPG thumbnail as it is optimized for minimal disk space. If you need a high quality screenshot, consider using the command-line or the NodeJS module.  
