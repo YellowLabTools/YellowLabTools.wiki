@@ -3,7 +3,9 @@
   "runId": 123456,
   "params": {
     "url": "http://www.example.com",
-    "options": {}
+    "options": {
+        "device": "desktop"
+    }
   },
   "scoreProfiles": {
     "generic": {
