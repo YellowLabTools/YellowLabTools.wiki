@@ -88,7 +88,7 @@ See the JSON output format [here](https://github.com/gmetais/YellowLabTools/wiki
 
 ## Exclude some parts of the result
 
-You can exclude some fields (for a smaller response) with the `exclude` param of the query string (comma-separated).
+You can exclude some fields (for a smaller response) by adding an `exclude` param to the query string (comma-separated).
 ```
 GET http://yellowlab.tools/api/results/<runId>?exclude=<fieldName1>,<fieldName2>
 ```
