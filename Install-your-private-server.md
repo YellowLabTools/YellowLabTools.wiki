@@ -26,7 +26,7 @@ If `npm install` fails, try this command `npm install -g node-gyp` and retry `np
 node bin/server.js
 ```
 
-3bis) If you want to have the webperf optimized front-end (minification, concatenation, ...)
+3bis) If you want a minified version of YLT, you can build with grunt and use the `production` flag
 ```shell
 npm install -g grunt-cli
 grunt build
