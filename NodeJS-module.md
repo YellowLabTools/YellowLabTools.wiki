@@ -51,6 +51,9 @@ Use "phone" or "tablet" to simulate a mobile device (by user-agent and viewport 
 The path where you want the screenshot to be saved (or false if you don't want a screenshot).  
 The file will be a large PNG file (unlike the public API option that only stores a small JPG thumbnail).
 
+##### cookie [String]
+Adds a cookie on the main domain. Example: `bar=foo;domain=url`.
+
 ##### jsDeepAnalysis [Boolean]
 Should the JS profiler analyze and return sub-function calls. It is mainly used to understand what underlying DOM manipulations are made by jQuery functions. If true, a spied function such as the jQuery `$('#foo')` will have a child function `getElementById('foo')` in the JSON output.
 
