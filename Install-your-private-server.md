@@ -4,7 +4,7 @@ Installing your own version is not difficult. It can be usefull if you work on a
 
 _Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost)._
 
-You need these 3 tools: [Git](http://git-scm.com/downloads), [NodeJS](http://nodejs.org/download/) and [Bower](http://bower.io/#install-bower). Click on the links to know how to install them.
+You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/). Click on the links to know how to install them.
 
 On Linux, you will also need libjpeg, that you can install this way: `sudo apt-get install libjpeg-dev`. 
 
@@ -17,7 +17,6 @@ git clone https://github.com/gmetais/YellowLabTools.git
 ```shell
 cd YellowLabTools
 npm install
-bower install
 ```
 If `npm install` fails, try this command `npm install -g node-gyp` and retry `npm install` after.
 
