@@ -44,3 +44,6 @@ Example: `--cookie="bar=foo;domain=url"`.
 
 ##### JS deep analysis
 `--js-deep-analysis` When activated, the javascriptExecutionTree will contain sub-requests.
+
+##### reporter
+`--reporter` The default output is JSON. You can switch to XML by setting `--reporter=xml`.
