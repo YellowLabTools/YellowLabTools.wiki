@@ -47,3 +47,6 @@ Example: `--cookie="bar=foo;domain=url"`.
 
 ##### reporter
 `--reporter` The default output is JSON. You can switch to XML by setting `--reporter=xml`.
+
+##### basic HTTP authentication
+`--auth-user` and `--auth-pass` Authentication username and password. If your authentication is not basic (form based), you might be able to copy the session cookie from your browser, paste it in the `--cookie` parameter and launch a run before your cookie expires.
