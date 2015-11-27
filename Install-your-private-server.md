@@ -4,7 +4,7 @@ Installing your own version is not difficult. It can be usefull if you work on a
 
 _Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost)._
 
-You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/). Click on the links to know how to install them.
+You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (version 0.12). Click on the links to know how to install them.
 
 On Linux, you will also need libjpeg, that you can install this way: `sudo apt-get install libjpeg-dev`. 
 
