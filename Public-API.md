@@ -43,8 +43,6 @@ When `waitForResponse` is `true`, the default behavior is to redirect you to the
 - **javascriptExecutionTree** redirects the query to `/api/results/<runId>/javascriptExecutionTree` (`jsTimeline` option required)
 - **phantomas** redirects the query to `/api/results/<runId>/toolsResults/phantomas`
 
-##### jsTimeline [Boolean]
-When `jsTimeline` is `true`, the `javascriptExecutionTree` is calculated and returned by the API. Default is `false`.
 
 ## Check the status of a run
 
