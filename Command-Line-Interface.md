@@ -30,7 +30,7 @@ The result is printed directly to the stdout, and is JSON. Don't hesitate to ask
 
 You can launch the test with optional parameters like this:
 ```shell
-yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png --js-deep-analysis
+yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png
 ```
 ##### device
 `--device=` Use "phone" or "tablet" to simulate a mobile device (by user-agent and viewport size). Default is "desktop".
@@ -41,9 +41,6 @@ yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png --js-deep-anal
 ##### cookie
 `--cookie=` Adds a cookie on the main domain.  
 Example: `--cookie="bar=foo;domain=url"`.
-
-##### JS deep analysis
-`--js-deep-analysis` When activated, the javascriptExecutionTree will contain sub-requests.
 
 ##### reporter
 `--reporter` The default output is JSON. You can switch to XML by setting `--reporter=xml`.
