@@ -40,7 +40,7 @@ With `waitForResponse` set to `false`, the request will respond instantly with a
 When `waitForResponse` is `true`, the default behavior is to redirect you to the full result JSON, which is heavy. If you only need a part of it, you can use this option to indicate which part of the response you need.  
 - **generalScores** redirects the query to `/api/results/<runId>/generalScores`
 - **rules** redirects the query to `/api/results/<runId>/rules`
-- **javascriptExecutionTree** redirects the query to `/api/results/<runId>/javascriptExecutionTree` (`jsTimeline` option required)
+- **javascriptExecutionTree** redirects the query to `/api/results/<runId>/javascriptExecutionTree`
 - **phantomas** redirects the query to `/api/results/<runId>/toolsResults/phantomas`
 
 
@@ -108,7 +108,6 @@ GET http://yellowlab.tools/api/results/<runId>/rules
 ```
 GET http://yellowlab.tools/api/results/<runId>/javascriptExecutionTree
 => Returns the JavaScript profiling informations
-   (jsTimeline option required)
 ```
 
 ```
