@@ -6,7 +6,7 @@ _Recommended if you want to create your own server, or if you want to run YLT on
 
 You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (version 0.12). Click on the links to know how to install them.
 
-On Linux, you will also need libjpeg, that you can install this way: `sudo apt-get install libjpeg-dev`. 
+On Linux, you will also need libjpeg, that you can install this way: `sudo apt-get install libjpeg-dev libfontconfig`. 
 
 1) Clone this repository somewhere on your computer:
 ```shell
