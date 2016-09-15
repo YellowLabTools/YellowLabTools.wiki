@@ -1,7 +1,12 @@
 Yellow Lab Tools is build around a core, which is a NodeJS module. The server uses the core, the CLI uses the core, and you can use if also if none of them fits your needs.
 
-*Don't hesitate to contact us before coding, your need could be the need of the many. So adding the functionality directly into YLT would probably be great.*
+*Don't hesitate to contact us before coding something around YLT, your need could be the need of the many. So adding the functionality directly into YLT would probably be great.*
 
+### Requirements
+
+- NodeJS > 4.0
+- Make sure you have the requirements listed here: https://github.com/nodejs/node-gyp#installation
+- On Linux, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`
 
 ### Add the module inside your NodeJS project
 
