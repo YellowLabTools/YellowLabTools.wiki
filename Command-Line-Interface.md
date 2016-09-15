@@ -1,7 +1,14 @@
 The core of Yellow Lab Tools can be executed as a standalone from the command line. It simply analyzes a page and outputs the JSON when the test is complete.
 
+### Requirements
+
+- You need [NodeJS](http://nodejs.org/download/) (version > 4.0).
+- Make sure you have the requirements listed here: https://github.com/nodejs/node-gyp#installation
+- On Linux, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`.
+
 ### Install Yellow Lab Tools
-You need to install it globally, so the `yellowlabtools` CLI is automatically added to your PATH.
+
+Install Yellow Lab Tools globally (with the `-g` flag), so the `yellowlabtools` CLI is automatically added to your PATH.
 
 ```shell
 npm install -g yellowlabtools
