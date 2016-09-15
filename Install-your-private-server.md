@@ -2,11 +2,15 @@ Installing your own version is not difficult. It can be usefull if you work on a
 
 ## Method 1: Manual installation
 
-_Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost)._
+_Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost). Please note that this installation can be a bit difficult because of some dependencies, especially on Windows._
 
-You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (version 0.12). Click on the links to know how to install them.
+#### Requirements
 
-On Linux, you will also need libjpeg, that you can install this way: `sudo apt-get install libjpeg-dev libfontconfig`. 
+- You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (version > 4.0).
+- Now make sure you have the requirements listed here: https://github.com/nodejs/node-gyp#installation
+- On Linux, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`.
+
+#### Install steps
 
 1) Clone this repository somewhere on your computer:
 ```shell
@@ -32,7 +36,7 @@ grunt build
 NODE_ENV=production node bin/server.js
 ```
 
-4) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`, as well as the `baseUrl` if you plan to access your server on a path that's not the root path (`/`).
+4) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`. For advanced users, the `baseUrl` can be changed too, if you plan to access your server on a path that's not the root path (`/`).
 
 
 ## Method 2: In a virtual machine with Vagrant
