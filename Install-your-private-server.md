@@ -1,4 +1,4 @@
-Installing your own version is not difficult. It can be usefull if you work on a super-secret project, not accessible from the web.
+Installing your own version is not difficult. It can be useful if you work on a super-secret project, not accessible from the web.
 
 ## Method 1: Manual installation
 
