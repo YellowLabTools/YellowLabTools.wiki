@@ -43,6 +43,23 @@ When `waitForResponse` is `true`, the default behavior is to redirect you to the
 - **javascriptExecutionTree** redirects the query to `/api/results/<runId>/javascriptExecutionTree`
 - **phantomas** redirects the query to `/api/results/<runId>/toolsResults/phantomas`
 
+##### proxy [String]
+Uses the defined HTTP proxy to access the website. Syntax is `host:port`.
+
+##### cookie [String]
+Adds a cookie on the main domain. Example: "bar=foo;domain=url".
+
+##### basic HTTP authentication
+Use `authUser` and `authPass` to send the authentication username and password. If your authentication is not basic (form based), you might be able to copy the session cookie from your browser, paste it in the `cookie` parameter and launch a run before your cookie expires.
+
+##### blockDomain [String]
+Disallow requests to given domain(s), aka blacklist. Comma separated.
+
+##### allowDomain [String]
+Allow requests to given domain(s), aka whitelist. Comma separated.
+
+##### noExternals [Boolean]
+Block requests to all 3rd party domains.
 
 ## Check the status of a run
 
