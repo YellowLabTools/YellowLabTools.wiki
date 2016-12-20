@@ -45,6 +45,9 @@ yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png
 ##### screenshot
 `--screenshot=` Will take a screenshot and use this value as the output path. It needs to end with ".png".
 
+##### proxy
+`--proxy=` Uses the defined HTTP proxy to access the website. Syntax is `host:port`.
+
 ##### cookie
 `--cookie=` Adds a cookie on the main domain.  
 Example: `--cookie="bar=foo;domain=url"`.
