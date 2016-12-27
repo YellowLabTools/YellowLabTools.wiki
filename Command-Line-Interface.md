@@ -49,8 +49,8 @@ yellowlabtools www.google.fr --screenshot=/my/path/screenshot.png
 `--proxy=` Uses the defined HTTP proxy to access the website. Syntax is `host:port`.
 
 ##### cookie
-`--cookie=` Adds a cookie on the main domain.  
-Example: `--cookie="bar=foo;domain=url"`.
+`--cookie=` Adds a cookie for a domain. Multiple cookies can be set, using a pipe separator.  
+Example: `--cookie="bar1=foo1;domain=.domain1.com|bar2=foo2;domain=www.domain2.com"`.
 
 ##### reporter
 `--reporter` The default output is JSON. You can switch to XML by setting `--reporter=xml`.
