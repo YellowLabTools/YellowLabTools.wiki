@@ -47,7 +47,7 @@ When `waitForResponse` is `true`, the default behavior is to redirect you to the
 Uses the defined HTTP proxy to access the website. Syntax is `host:port`.
 
 ##### cookie [String]
-Adds a cookie on the main domain. Example: "bar=foo;domain=url".
+Adds a cookie for a domain. Multiple cookies can be set, using a pipe separator. Example: "bar1=foo1;domain=.domain1.com|bar2=foo2;domain=www.domain2.com".
 
 ##### Basic HTTP authentication
 Use `authUser` and `authPass` to send the authentication username and password. If your authentication is not basic (form based), you might be able to copy the session cookie from your browser, paste it in the `cookie` parameter and launch a run before your cookie expires.
