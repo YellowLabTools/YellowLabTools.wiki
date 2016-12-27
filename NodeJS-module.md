@@ -57,7 +57,7 @@ The path where you want the screenshot to be saved (or false if you don't want a
 The file will be a large PNG file (unlike the public API option that only stores a small JPG thumbnail).
 
 ##### cookie [String]
-Adds a cookie on the main domain. Example: `bar=foo;domain=url`.
+Adds a cookie for a domain. Multiple cookies can be set, using a pipe separator. Example: `bar1=foo1;domain=.domain1.com|bar2=foo2;domain=www.domain2.com`.
 
 ##### authUser [String] & authPass [String]
 Username and password for basic HTTP authentication. If your authentication is not basic (form based), you might be able to copy the session cookie from your browser, paste it in the "Cookie" setting and launch a run before your cookie expires.
