@@ -40,9 +40,12 @@ NODE_ENV=production node bin/server.js
 4) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`. For advanced users, the `baseUrl` can be changed too, if you plan to access your server on a path that's not the root path (`/`).
 
 
-## Method 2: In a virtual machine with Vagrant
+## Method 2: In a virtual machine with Docker
 
-_Recommended if you already know Vagrant._
+[@jguyomard](https://github.com/jguyomard) maintains [a Docker image for YellowLabTools](https://github.com/jguyomard/docker-yellowlabtools). Many thanks!
+
+
+## Method 3: In a virtual machine with Vagrant
 
 You need VirtualBox & Vagrant.
 
