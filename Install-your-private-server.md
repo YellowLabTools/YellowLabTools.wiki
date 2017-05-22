@@ -25,6 +25,8 @@ npm install
 ```
 If `npm install` fails, try this command `npm install -g node-gyp` and retry `npm install` after.
 
+If it still fails (mostly on MacOS), downgrade your NodeJS version to 4, delete the `/node_modules/` directory and retry `npm install` again.
+
 3) Launch the server
 ```shell
 node bin/server.js
