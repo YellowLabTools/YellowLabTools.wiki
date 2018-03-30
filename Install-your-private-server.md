@@ -6,7 +6,7 @@ _Recommended if you want to create your own server, or if you want to run YLT on
 
 #### Requirements
 
-- You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (version > 4.0).
+- You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (the best node version for YLT seems to be v6.14, higher versions seem to fail on Linux).
 - Now make sure you have the requirements listed here: https://github.com/nodejs/node-gyp#installation
 - On Debian, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`.
 - On CentOS/RHEL, you also need libjpeg-turbo and fontconfig: `sudo yum install libjpeg-turbo-devel fontconfig`
