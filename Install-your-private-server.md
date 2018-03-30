@@ -1,4 +1,4 @@
-Installing your own version is not difficult. It can be useful if you work on a super-secret project, not accessible from the web.
+Installing your own version can be useful if you work on a super-secret project, not accessible from the web, or if you need to run a lot of tests per day.
 
 ## Method 1: Manual installation
 
