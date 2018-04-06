@@ -1,9 +1,9 @@
-The API is RESTful and is hosted on `http://yellowlab.tools/api`. You can call it from any language able to send an HTTP request, or from a browser (CORS allowed).
+The API is RESTful and is hosted on `https://yellowlab.tools/api`. You can call it from any language able to send an HTTP request, or from a browser (CORS allowed).
 
 ## Launch a run
 
 ```
-POST http://yellowlab.tools/api/runs
+POST https://yellowlab.tools/api/runs
 ```
 The parameters are sent in the body as JSON. For this, your need to:
 - add this header `Content-Type: application/json`
@@ -29,7 +29,7 @@ Use "phone" or "tablet" to simulate a mobile device (by user-agent and viewport 
 ##### screenshot [Boolean]
 If true, takes a screenshot of the loaded webpage. Default is false.  
 The screenshot is a small, low-quality JPG thumbnail as it is optimized for minimal disk space. If you need a high quality screenshot, consider using the command-line or the NodeJS module.  
-The JSON result will contain an additional `screenshotUrl` property. This url can also be guessed from the runId: `http://yellowlab.tools/api/results/<runId>/screenshot.jpg`.
+The JSON result will contain an additional `screenshotUrl` property. This url can also be guessed from the runId: `https://yellowlab.tools/api/results/<runId>/screenshot.jpg`.
 
 ##### waitForResponse [Boolean]
 This API request can work in two modes.
@@ -68,7 +68,7 @@ The run is pushed in a waiting queue which launches one run at a time.
 
 You can then ask the status of the run with this request:
 ```
-GET http://yellowlab.tools/api/runs/<runId>
+GET https://yellowlab.tools/api/runs/<runId>
 ```
 
 Response:
@@ -95,7 +95,7 @@ Response:
 
 One the run is complete, you can get the result with this request:
 ```
-GET http://yellowlab.tools/api/results/<runId>
+GET https://yellowlab.tools/api/results/<runId>
 ```
 
 If the run is not yet complete or if the run failed, the API will respond with a 404 Not found error. Otherwise, you receive the full JSON.  
@@ -105,7 +105,7 @@ See the JSON output format [here](https://github.com/gmetais/YellowLabTools/wiki
 
 You can exclude some fields (for a smaller response) by adding an `exclude` param to the query string (comma-separated).
 ```
-GET http://yellowlab.tools/api/results/<runId>?exclude=<fieldName1>,<fieldName2>
+GET https://yellowlab.tools/api/results/<runId>?exclude=<fieldName1>,<fieldName2>
 ```
 
 ## Retrieve a part of the result only
@@ -113,22 +113,22 @@ GET http://yellowlab.tools/api/results/<runId>?exclude=<fieldName1>,<fieldName2>
 If you don't need the entire JSON, you can specify which part of the response you want, by telling which part you need at the end of the url.
 
 ```
-GET http://yellowlab.tools/api/results/<runId>/generalScores
+GET https://yellowlab.tools/api/results/<runId>/generalScores
 => Returns the calculated general score and all the category scores
 ```
 
 ```
-GET http://yellowlab.tools/api/results/<runId>/rules
+GET https://yellowlab.tools/api/results/<runId>/rules
 => Returns the scores for each YLT rule and offenders
 ```
 
 ```
-GET http://yellowlab.tools/api/results/<runId>/javascriptExecutionTree
+GET https://yellowlab.tools/api/results/<runId>/javascriptExecutionTree
 => Returns the JavaScript profiling informations
 ```
 
 ```
-GET http://yellowlab.tools/api/results/<runId>/phantomas
+GET https://yellowlab.tools/api/results/<runId>/phantomas
 => Returns the raw JSON result from Phantomas
 ```
 
@@ -136,7 +136,7 @@ GET http://yellowlab.tools/api/results/<runId>/phantomas
 
 If the run was launched with the `screenshot` option, the image will be available at this URL:
 ```
-GET http://yellowlab.tools/api/results/<runId>/screenshot.jpg
+GET https://yellowlab.tools/api/results/<runId>/screenshot.jpg
 ```
 
 
