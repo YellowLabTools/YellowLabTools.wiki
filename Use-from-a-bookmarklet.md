@@ -2,7 +2,7 @@
 
 You can create a bookmark with this code:
 
-```javascript:(function(){var win=window.open('https://yellowlab.tools?url='+encodeURIComponent(window.location.href )+'&run=1','_blank');win.focus();})()```
+```javascript:(function(){var win=window.open('https://yellowlab.tools?url='+encodeURIComponent(window.location.href)+'&run=1','_blank');win.focus();})()```
 
 It will open a new browser tab and directly launch a run on the current webpage url.
 
