@@ -22,4 +22,4 @@ Example: `https://yellowlab.tools/?url=https:%2F%2Fwww.google.com&run=1`
 
 ## Browser extension
 
-Does anyone want to create an extension that automatically launches a run?
+[This Chrome extension](https://chrome.google.com/webstore/detail/all-in-one-pagespeed-test/egfdommobpfddelipocoipmblbeikhgg) created by Evgeniy Orlov automatically opens and runs YellowLabTools and 3 other tools (PSI, WPT, GTMetrix).
