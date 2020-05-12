@@ -23,7 +23,7 @@ git clone https://github.com/gmetais/YellowLabTools.git
 cd YellowLabTools
 npm install
 ```
-If `npm install` fails, try this command `npm install -g node-gyp` and retry `npm install` after.
+If `npm install` fails, try these two commands `npm install -g node-gyp` then `npm config set unsafe-perm true` and retry `npm install` after.
 
 If it still fails (mostly on MacOS), downgrade your NodeJS version to 4, delete the `/node_modules/` directory and retry `npm install` again.
 
