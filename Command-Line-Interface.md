@@ -57,3 +57,7 @@ Example: `--cookie="bar1=foo1;domain=.domain1.com|bar2=foo2;domain=www.domain2.c
 
 ##### basic HTTP authentication
 `--auth-user` and `--auth-pass` Authentication username and password. If your authentication is not basic (form based), you might be able to copy the session cookie from your browser, paste it in the `--cookie` parameter and launch a run before your cookie expires.
+
+## Debugging
+
+See the page [How do I debug Yellow Lab Tools?](https://github.com/YellowLabTools/YellowLabTools/wiki/How-do-I-debug-YellowLabTools%3F)  
