@@ -68,3 +68,7 @@ Username and password for basic HTTP authentication. If your authentication is n
 The `data` attribute provided in the `.then()` is the entire JSON response.  
 See the JSON output format [here](https://github.com/gmetais/YellowLabTools/wiki/JSON-output-format).
 
+
+### Debugging
+
+See the page [How do I debug Yellow Lab Tools?](https://github.com/YellowLabTools/YellowLabTools/wiki/How-do-I-debug-YellowLabTools%3F)  
