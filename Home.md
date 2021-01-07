@@ -2,5 +2,6 @@
 [How do I use the Command Line Interface?](https://github.com/gmetais/YellowLabTools/wiki/Command-Line-Interface)  
 [How do I use the NPM package?](https://github.com/gmetais/YellowLabTools/wiki/NodeJS-module)  
 [How do I use the API?](https://github.com/gmetais/YellowLabTools/wiki/Public-API)  
+[How do I debug one of the above?](https://github.com/YellowLabTools/YellowLabTools/wiki/How-do-I-debug-YellowLabTools%3F)  
 [What the JSON output format looks like?](https://github.com/gmetais/YellowLabTools/wiki/JSON-output-format)  
 [How do I add a YellowLabTools bookmark to my browser?](https://github.com/gmetais/YellowLabTools/wiki/Use-from-a-bookmarklet)  
