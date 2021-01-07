@@ -63,3 +63,7 @@ vagrant up
 ```
 
 3) Open your browser to [http://10.10.10.10](http://10.10.10.10) and have fun.
+
+## Debugging
+
+See the page [How do I debug Yellow Lab Tools?](https://github.com/YellowLabTools/YellowLabTools/wiki/How-do-I-debug-YellowLabTools%3F)  
