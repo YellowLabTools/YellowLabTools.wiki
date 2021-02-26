@@ -42,7 +42,7 @@ NODE_ENV=production node bin/server.js
 
 ## Method 2: In a virtual machine with Docker
 
-[@jguyomard](https://github.com/jguyomard) maintains [a Docker image for YellowLabTools](https://github.com/jguyomard/docker-yellowlabtools). Many thanks!
+[@ousamabenyounes](https://github.com/ousamabenyounes) maintains [a Docker image for YellowLabTools](https://hub.docker.com/r/ousamabenyounes/yellowlabtools). Many thanks!
 
 
 ## Method 3: In a virtual machine with Vagrant
