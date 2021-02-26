@@ -15,7 +15,7 @@ _Recommended if you want to create your own server, or if you want to run YLT on
 
 1) Clone this repository somewhere on your computer:
 ```shell
-git clone https://github.com/gmetais/YellowLabTools.git
+git clone https://github.com/YellowLabTools/YellowLabTools.git
 ```
 
 2) Get inside the newly created folder and install the dependencies:
