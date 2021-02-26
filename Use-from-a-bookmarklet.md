@@ -19,7 +19,3 @@ Example: `https://yellowlab.tools/?url=https:%2F%2Fwww.google.com`
 If the `url` parameter is given and `run` is true, than the test is automatically launched.
 Example: `https://yellowlab.tools/?url=https:%2F%2Fwww.google.com&run=1`
 
-
-## Browser extension
-
-Evgeniy Orlov has created an extension that automatically opens and runs YellowLabTools and 3 other tools (PSI, WPT, GTMetrix) on the current url you're browsing. It's available on [Chrome](https://chrome.google.com/webstore/detail/all-in-one-pagespeed-test/egfdommobpfddelipocoipmblbeikhgg) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/all-in-one-pagespeed-test/).
