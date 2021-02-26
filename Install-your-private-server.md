@@ -2,7 +2,7 @@ Installing your own version can be useful if you work on a super-secret project,
 
 ## Method 1: Manual installation
 
-_Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost). Please note that this installation can be a bit difficult because of some dependencies, especially on Windows._
+_Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost). Please note that I've only tested this installation on Linux and MacOS, not on Windows._
 
 #### Requirements
 
