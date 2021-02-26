@@ -45,22 +45,6 @@ NODE_ENV=production node bin/server.js
 [@ousamabenyounes](https://github.com/ousamabenyounes) maintains [a Docker image for YellowLabTools](https://hub.docker.com/r/ousamabenyounes/yellowlabtools). Many thanks!
 
 
-## Method 3: In a virtual machine with Vagrant
-
-You need VirtualBox & Vagrant.
-
-1) Clone this repository somewhere on your computer:
-```shell
-git clone https://github.com/gmetais/YellowLabTools.git
-```
-
-2) Get inside the newly created folder and build the virtual machine:
-```shell
-cd YellowLabTools
-vagrant up
-```
-
-3) Open your browser to [http://10.10.10.10](http://10.10.10.10) and have fun.
 
 ## Debugging
 
