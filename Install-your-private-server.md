@@ -53,7 +53,7 @@ See the page [How do I debug Yellow Lab Tools?](https://github.com/YellowLabTool
 
 ## Commercial or promotional usage
 
-This software is released with a license that allows you to use Yellow Lab Tools in any way you like, including hosting a public instance.
+This software is released with a license that allows you to use Yellow Lab Tools in any way you like, including hosting a public instance. 
 
 But:
 * Please make sure that your instance is not (accidentally or intentionally) competing with the official public instance in term of SEO on the name "Yellow Lab Tools" (use a robots.txt file to prevent indexation).
