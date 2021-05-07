@@ -1,5 +1,7 @@
 Installing your own version can be useful if you work on a super-secret project, not accessible from the web, or if you need to run a lot of tests per day.
 
+Note: As per May 2021, the project was split into two parts. The YellowLabTools repository contains the NPM module and the command line client. The YellowLabTools-server repository contains the code for the server. 
+
 ## Method 1: Manual installation
 
 _Recommended if you want to create your own server, or if you want to run YLT on your computer (can be useful for testing a page on localhost). Please note that I've only tested this installation on Linux and MacOS, not on Windows._
@@ -13,14 +15,14 @@ _Recommended if you want to create your own server, or if you want to run YLT on
 
 #### Install steps
 
-1) Clone this repository somewhere on your computer:
+1) Clone the server repository somewhere on your computer:
 ```shell
-git clone https://github.com/YellowLabTools/YellowLabTools.git
+git clone https://github.com/YellowLabTools/YellowLabTools-server.git
 ```
 
 2) Get inside the newly created folder and install the dependencies:
 ```shell
-cd YellowLabTools
+cd YellowLabTools-server
 npm install
 ```
 If `npm install` fails, try these two commands `npm install -g node-gyp` then `npm config set unsafe-perm true` and retry `npm install` after.
