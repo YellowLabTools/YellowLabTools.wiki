@@ -3,7 +3,6 @@ The core of Yellow Lab Tools can be executed as a standalone from the command li
 ### Requirements
 
 - You need [NodeJS](http://nodejs.org/download/) (version 12 is just fine).
-- Make sure you have the requirements listed here: https://github.com/nodejs/node-gyp#installation
 - On Linux, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`.
 
 ### Install Yellow Lab Tools
