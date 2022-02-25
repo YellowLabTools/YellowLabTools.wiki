@@ -9,7 +9,6 @@ _Recommended if you want to create your own server, or if you want to run YLT on
 #### Requirements
 
 - You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (the recommended version for NodeJS is 12).
-- Now make sure you have the requirements listed here: https://github.com/nodejs/node-gyp#installation
 - On Debian, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`.
 - On CentOS/RHEL, you also need libjpeg-turbo and fontconfig: `sudo yum install libjpeg-turbo-devel fontconfig`
 
@@ -60,7 +59,7 @@ This software is released with a license that allows you to use Yellow Lab Tools
 But:
 * Please make sure that your instance is not (accidentally or intentionally) competing with the official public instance in term of SEO on the name "Yellow Lab Tools" (use a robots.txt file to prevent indexation).
 * If you change the website's name, please add a visual mention and a link to the original project.
-* Any change you make to the code has to be public and open-source under the same license.
+* Any change you make to the code has to be public and open-sourced under the same license.
 * If you improve the tool in any way, I'd be happy if you could submit a pull request on the main project.
 * Please consider making a donation for the hard work.
 * Contact me in case you need help for installing or updating your instance, or just to say hello!
