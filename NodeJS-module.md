@@ -45,7 +45,7 @@ var yltOptions = {
     screenshot: '/my/path/screenshot.png'
 };
 
-ylt(urlToTest, options)
+ylt(urlToTest, yltOptions)
     .then(function(data) { });
 ```
 
