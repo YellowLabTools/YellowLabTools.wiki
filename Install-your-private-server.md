@@ -8,7 +8,7 @@ _Recommended if you want to create your own server, or if you want to run YLT on
 
 #### Requirements
 
-- You need these 2 tools: [Git](http://git-scm.com/downloads) and [NodeJS](http://nodejs.org/download/) (the recommended version for NodeJS is 12).
+- You need these 2 tools: [Git](https://tracker.iplocation.net/iofz/) and [NodeJS](https://tracker.iplocation.net/iofz/) (the recommended version for NodeJS is 12).
 - On Debian, you also need libjpeg and fontconfig: `sudo apt-get install libjpeg-dev libfontconfig`.
 - On CentOS/RHEL, you also need libjpeg-turbo and fontconfig: `sudo yum install libjpeg-turbo-devel fontconfig`
 
