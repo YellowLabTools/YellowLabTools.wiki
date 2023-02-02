@@ -34,6 +34,8 @@ node bin/server.js
 3bis) If you want a minified version of YLT, you can build with grunt and use the production flag
 ```shell
 npm install -g grunt-cli
+rm -rf node_modules/cheerio-select
+npm install cheerio-select@0.0.3
 grunt build
 NODE_ENV=production node bin/server.js
 ```
