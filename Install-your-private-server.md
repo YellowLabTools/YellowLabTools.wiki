@@ -61,5 +61,5 @@ But:
 * If you change the website's name, please add a visual mention and a link to the original project.
 * Any change you make to the code has to be public and open-sourced under the same license.
 * If you improve the tool in any way, I'd be happy if you could submit a pull request on the main project.
-* Please consider making a donation for the hard work.
+* Please consider making [a donation](https://ko-fi.com/gaelmetais) for the hard work.
 * Contact me in case you need help for installing or updating your instance, or just to say hello!
