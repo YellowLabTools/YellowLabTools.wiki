@@ -143,5 +143,5 @@ GET https://yellowlab.tools/api/results/<runId>/screenshot.jpg
 
 ## Anti flood
 
-To avoid abuse and keep the service free for everyone, the API will block your IP if you launched more than 25 runs in the last 24h. 
-If you have a good reason, please email me so i can give you an api-key. Otherwise, please create and host [your private instance](https://github.com/gmetais/YellowLabTools/wiki/Install-your-private-server).
+To avoid abuse and keep the service free for everyone, the API will block your IP address in case of overuse. Please don't launch more than 25 runs per 24h and more than 150 tests per month.
+If you have a good reason, please email me so I can give you an api-key. Otherwise, please create and host [your private instance](https://github.com/gmetais/YellowLabTools/wiki/Install-your-private-server).
