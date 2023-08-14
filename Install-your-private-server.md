@@ -26,9 +26,10 @@ npm install
 ```
 If `npm install` fails, try these two commands `npm install -g node-gyp` then `npm config set unsafe-perm true` and retry `npm install` after.
 
-3) Create the results folder
+3) Create the results folder and the tmp folder in the project's root
 ```shell
 mkdir results
+mkdir tmp
 ```
 
 4) Launch the server
