@@ -26,12 +26,17 @@ npm install
 ```
 If `npm install` fails, try these two commands `npm install -g node-gyp` then `npm config set unsafe-perm true` and retry `npm install` after.
 
-3) Launch the server
+3) Create the results folder
+```shell
+mkdir results
+```
+
+4) Launch the server
 ```shell
 node bin/server.js
 ```
 
-3bis) If you want a minified version of YLT, you can build with grunt and use the production flag
+4bis) If you want a minified version of YLT, you can build with grunt and use the production flag
 ```shell
 npm install -g grunt-cli
 rm -rf node_modules/cheerio-select
@@ -40,7 +45,7 @@ grunt build
 NODE_ENV=production node bin/server.js
 ```
 
-4) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`. For advanced users, the `baseUrl` can be changed too, if you plan to access your server on a path that's not the root path (`/`).
+5) Open your browser to [http://localhost:8383](http://localhost:8383). The default port 8383 can be changed in `server_config/settings.json`. For advanced users, the `baseUrl` can be changed too, if you plan to access your server on a path that's not the root path (`/`).
 
 
 ## Method 2: In a virtual machine with Docker
